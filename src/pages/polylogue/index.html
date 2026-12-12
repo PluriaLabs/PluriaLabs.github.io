@@ -1,14 +1,14 @@
-title: Polylogue · A social timeline without language barriers
-description: Polylogue is a native Mastodon app for iPhone, iPad and Mac that translates your timeline and lets you reply in another language. No Polylogue account, no ads, no tracking.
+title: Polylogue · Every network. Every language. One conversation.
+description: Polylogue is a native social reader for Mastodon and Bluesky on iPhone, iPad and Mac. Translate posts, bring accounts together and reply across languages. No ads, no tracking.
 ---
 <section class="hero center" aria-labelledby="hero-title">
 <div class="wrap">
 <p class="eyebrow">For iPhone, iPad and Mac</p>
-<h1 id="hero-title"><span>A social timeline</span> <span><em>without language barriers.</em></span></h1>
-<p class="lede">Polylogue is a native Mastodon app. Read posts in your own language, translated on your device, and reply in theirs after checking exactly what will be published.</p>
+<h1 id="hero-title"><span>Every network.</span> <span>Every language.</span> <span><em>One conversation.</em></span></h1>
+<p class="lede">Polylogue is a native social reader for Mastodon and Bluesky. Bring your accounts together, read posts in your own language and reply in theirs after checking exactly what will be published.</p>
 <div class="cta-row" id="get">
 <span class="btn btn-soon" role="note">Coming soon to the App Store</span>
-<a class="btn btn-ghost" href="/polylogue/features.html">Explore the features</a>
+<a class="btn btn-ghost" href="#features">Explore the features</a>
 </div>
 <p class="fineprint">Requires iOS or iPadOS 18 or later, or macOS 15 or later.</p>
 
@@ -16,13 +16,13 @@ description: Polylogue is a native Mastodon app for iPhone, iPad and Mac that tr
 <div class="ipad-main device">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="/polylogue/assets/shots/ipad-dark.jpg">
-<img src="/polylogue/assets/shots/ipad-light.jpg" width="1300" height="1886" alt="Polylogue on an iPad: the sidebar beside a Home timeline where posts written in Spanish, Japanese and French appear in English, each marked as translated on device.">
+<img src="/polylogue/assets/shots/ipad-light.jpg" width="1300" height="1886" alt="Polylogue on an iPad: the sidebar beside a Home feed where posts written in Spanish, Japanese and French appear in English, each marked as translated on device.">
 </picture>
 </div>
 <div class="phone device">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="/polylogue/assets/shots/iphone-dark.jpg">
-<img src="/polylogue/assets/shots/iphone-light.jpg" width="700" height="1522" alt="Polylogue on an iPhone showing Spanish and Japanese posts translated into English, with a Show original button under each.">
+<img src="/polylogue/assets/shots/iphone-light.jpg" width="700" height="1522" alt="Polylogue on an iPhone showing translated posts, with a Show original button under each.">
 </picture>
 </div>
 </div>
@@ -32,96 +32,342 @@ description: Polylogue is a native Mastodon app for iPhone, iPad and Mac that tr
 <div class="strip">
 <div class="wrap">
 <ul>
+<li>Mastodon and Bluesky</li>
 <li>No Polylogue account</li>
-<li>No ads, no analytics, no tracking</li>
+<li>No ads, analytics or tracking</li>
 <li>On-device translation</li>
-<li>Works with Mastodon-compatible servers</li>
 <li>No third-party libraries</li>
 </ul>
 </div>
 </div>
 
-<section aria-labelledby="why-title">
+<section id="why" aria-labelledby="why-title">
 <div class="wrap">
 <div class="section-head reveal">
 <p class="eyebrow">The idea</p>
-<h2 id="why-title">Join the conversation, whatever language it is in.</h2>
-<p class="lede">A polylogue is a conversation among many. Mastodon already connects people around the world; Polylogue helps them understand one another.</p>
+<h2 id="why-title">Social software should bring people together.</h2>
+<p class="lede">A polylogue is a conversation among many. Your communities may live on different networks and speak different languages; Polylogue gives them one calm, native place to meet.</p>
 </div>
 <div class="pillars">
 <article class="pillar reveal">
-<div class="glyph" aria-hidden="true">❝</div>
-<h3>Read</h3>
-<p>Posts in other languages are translated as you scroll, using Apple&rsquo;s Translation framework. The original is always one tap away.</p>
+<div class="glyph" aria-hidden="true">◎</div>
+<h3>Your networks</h3>
+<p>Sign in to Mastodon and Bluesky, switch accounts safely or read them together. The original networks remain the source of every post.</p>
 </article>
 <article class="pillar reveal">
-<div class="glyph" aria-hidden="true">❞</div>
-<h3>Reply</h3>
-<p>Write in your own language, preview the translation, edit it, and only then publish.</p>
+<div class="glyph" aria-hidden="true">❝</div>
+<h3>Your language</h3>
+<p>Translate posts, content warnings, quoted posts, hashtags and text in pictures. The original is always close at hand.</p>
 </article>
 <article class="pillar reveal">
 <div class="glyph" aria-hidden="true">✦</div>
-<h3>Stay in control</h3>
-<p>AI translation is optional, uses your own key, and is never used for private or direct posts.</p>
+<h3>Your attention</h3>
+<p>Catch up without an endless scroll, keep things for later and shape what reaches you without surrendering your feed to an opaque algorithm.</p>
 </article>
 </div>
 </div>
 </section>
 
-<section class="alt" aria-labelledby="translate-title">
+<section class="alt" id="translate" aria-labelledby="translate-title">
 <div class="wrap">
-<div class="row">
+<div class="row wide-visual">
 <div class="reveal">
 <p class="eyebrow">Translation</p>
-<h2 id="translate-title">On your device first.</h2>
-<p class="lede">Apple&rsquo;s Translation framework does the work on your device. Nothing about it passes through Pluria Labs.</p>
+<h2 id="translate-title">Understand the post, not just its words.</h2>
+<p class="lede">Apple&rsquo;s Translation framework works on your device. Polylogue translates as you read and keeps the source one tap away, so you can check nuance whenever it matters.</p>
 <ul class="checks">
-<li><b>Show original</b> or show translation, post by post.</li>
-<li><b>Translate through English</b> when Apple has no direct pair, with both steps on your device.</li>
-<li><b>Text in images</b> is recognized on your device and translated.</li>
-<li><b>Optional AI</b> from OpenAI, Anthropic, Google Gemini or a compatible service, with your own API key.</li>
+<li><b>Translate the whole post</b>, including content warnings, quoted posts and conversation replies.</li>
+<li><b>Recognize text in images</b> on your device, then place the translation over the picture.</li>
+<li><b>Keep a personal glossary</b> for names, specialist terms and phrases that should always be handled your way.</li>
+<li><b>Search across languages</b> using both original and translated text that your device has already encountered.</li>
+<li><b>Fall back to your own AI provider</b> for public content when Apple does not support a language pair.</li>
 </ul>
 <p class="fineprint">Languages and language pairs depend on what Apple supports on your device.</p>
 </div>
-<div class="visual reveal">
+<div class="visual pair reveal">
+<div class="backdrop" aria-hidden="true"></div>
+<div class="device">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="/polylogue/assets/shots/iphone-dark.jpg">
+<img src="/polylogue/assets/shots/iphone-light.jpg" width="700" height="1522" loading="lazy" alt="A Polylogue feed on iPhone with posts translated into English and controls for seeing the originals.">
+</picture>
+</div>
 <div class="card">
-<h3>Reply across languages</h3>
+<p class="eyebrow" style="margin-bottom:.6rem">Reply across languages</p>
+<h3>Review before you publish.</h3>
 <ul class="checks" style="margin-top:.6rem">
-<li>Write your reply in your reading language.</li>
-<li>Press <b>Preview</b> to see your original and the translation together.</li>
+<li>Write in the language you know best.</li>
+<li>Preview the destination-language version beside your original.</li>
 <li>Edit the translation until it says what you mean.</li>
-<li>Press <b>Publish</b>. Only the version you reviewed is posted.</li>
+<li>Publish only the version you approved.</li>
 </ul>
-<p class="fineprint">Mastodon publishes one language version of each post. Polylogue keeps your original on your device.</p>
 </div>
 </div>
 </div>
 </div>
 </section>
 
-<section id="privacy" aria-labelledby="privacy-title">
+<section id="networks" aria-labelledby="networks-title">
+<div class="wrap">
+<div class="section-head reveal">
+<p class="eyebrow">Mastodon and Bluesky</p>
+<h2 id="networks-title">Two networks. One native vocabulary.</h2>
+<p class="lede">Polylogue respects what makes each network different while giving everyday actions the same clear shape.</p>
+</div>
+<div class="syntaxes reveal">
+<div class="syntax">
+<header><span>Mastodon</span><span>federated</span></header>
+<pre translate="no"><span class="tk-h">Home</span>       people you follow
+Local      your server
+Federated  the wider network
+Custom     lists you build</pre>
+</div>
+<div class="syntax">
+<header><span>Bluesky</span><span>AT Protocol</span></header>
+<pre translate="no"><span class="tk-h">Home</span>       people you follow
+Discover   suggested posts
+Feeds      lists and algorithms
+Messages   private conversations</pre>
+</div>
+</div>
+<p class="arrow-note reveal">Add more than one account? <b>All Accounts brings their feeds together</b> without mixing credentials or private data.</p>
+</div>
+</section>
+
+<section class="alt" id="read" aria-labelledby="read-title">
+<div class="wrap">
+<div class="row">
+<div class="reveal">
+<p class="eyebrow">Feeds that keep up</p>
+<h2 id="read-title">Live when you want it. Quiet when you do not.</h2>
+<p class="lede">New posts arrive in one efficient foreground connection and wait behind a calm new-posts control. Your place does not jump while you are reading.</p>
+<ul class="checks">
+<li><b>Home, Local, Federated, Custom and hashtag feeds</b> update live, with polling as a fallback.</li>
+<li><b>Full, Media Free and Compact layouts</b> remember how you prefer to scan.</li>
+<li><b>Reading positions</b> help you return to where you left off.</li>
+<li><b>Complete conversations</b> open around any post, with branches, quotes, media, polls and edit history intact.</li>
+<li><b>Server filters and sensitive-media controls</b> stay in force throughout the app.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="backdrop" aria-hidden="true"></div>
+<div class="device">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="/polylogue/assets/shots/ipad-dark.jpg">
+<img src="/polylogue/assets/shots/ipad-light.jpg" width="1300" height="1886" loading="lazy" alt="Polylogue on iPad with a sidebar of feeds and account tools beside the current timeline.">
+</picture>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="features" aria-labelledby="features-title">
+<div class="wrap">
+<div class="section-head reveal">
+<p class="eyebrow">Everything around the feed</p>
+<h2 id="features-title">A full social client, not a translated web view.</h2>
+<p class="lede">The ordinary work of following people, finding things, publishing and staying safe is native from end to end.</p>
+</div>
+<div class="grid">
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌕</span><h3>Explore and search</h3><p>Find people, posts and hashtags. Browse trending posts, topics, links and suggested accounts where the network provides them.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">#</span><h3>Hashtag feeds</h3><p>Follow tags, search translated aliases and build saved feeds with OR, AND, NOT, source and media rules.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☰</span><h3>Lists, feeds and Collections</h3><p>Create Mastodon Custom Feeds, pin Bluesky feeds and manage Mastodon 5 Collections on servers that support them.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◎</span><h3>Profiles and relationships</h3><p>Browse posts, replies, media, followers and following. Follow, mute, block, report and manage account-specific preferences.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✉</span><h3>Messages</h3><p>Read private conversations in a dedicated inbox, open their threads and remove conversations without confusing them with the public feed.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◉</span><h3>Notifications that make sense</h3><p>Separate mentions, activity and follows, review related events together, dismiss individual notices and keep unread state in step with the server.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">★</span><h3>Saved posts and likes</h3><p>Browse server-synced saved posts and likes in their own paginated feeds, then open the full conversation.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⚑</span><h3>People &amp; Safety</h3><p>Search following, followers, requests, mutes, blocks and blocked domains from one relationship-aware hub.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☷</span><h3>Polls and media</h3><p>Vote in polls and publish pictures or video with accessibility descriptions, sensitive-media controls and server-aware limits.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">↺</span><h3>Edits, quotes and reactions</h3><p>Edit or delete your posts, inspect revision history, quote with the right audience context and see who liked or boosted a post.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☁</span><h3>Announcements</h3><p>Read server notices, react when allowed and keep an on-device history after an announcement has expired.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◐</span><h3>Try it offline</h3><p>Explore the interface with a built-in demo account before signing in. Nothing in the demo can be published.</p></article>
+</div>
+<p class="center reveal" style="margin-top:2.2rem"><a class="btn btn-ghost" href="/polylogue/guide/">Browse the User Guide</a> <a class="btn btn-ghost" href="/polylogue/features.html">See every feature</a></p>
+</div>
+</section>
+
+<section class="alt" id="lab" aria-labelledby="lab-title">
+<div class="wrap">
+<div class="section-head reveal">
+<p class="eyebrow">Polylogue Lab</p>
+<h2 id="lab-title">More useful than an endless scroll.</h2>
+<p class="lede">Polylogue adds private, client-side tools on top of your networks. They organize what your device has already seen; they do not change the source feed or train a service on your reading.</p>
+</div>
+<div class="row">
+<div class="reveal">
+<h3>Catch up with an ending.</h3>
+<p class="lede">Daily Edition makes a finite, source-linked digest from recent posts. Read it, reach the end and get on with the day.</p>
+<ul class="checks">
+<li><b>Semantic Lenses</b> rank Home posts around a subject or intention you choose.</li>
+<li><b>Topic Snoozes</b> temporarily set aside a subject without muting the people discussing it.</li>
+<li><b>Post Inbox</b> keeps read-later items, reminders and things you want to finish.</li>
+<li><b>Local search</b> finds original and translated text your device has encountered.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="card">
+<p class="eyebrow" style="margin-bottom:.6rem">A different view of the conversation</p>
+<h3>See the branches.</h3>
+<p>Conversation Atlas lays a thread out as a branching map. Follow the reply you care about without losing the rest of the discussion.</p>
+<ul class="checks">
+<li>Every item links back to its real post.</li>
+<li>Translations remain available in the map.</li>
+<li>No conversation is copied to a Pluria Labs server.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="row flip">
+<div class="reveal">
+<h3>Remember the context that networks forget.</h3>
+<p class="lede">Private notes, terminology and plans stay with the account that created them.</p>
+<ul class="checks">
+<li><b>People notes</b> keep private context about an account on your device.</li>
+<li><b>Translation glossaries</b> make recurring terms consistent.</li>
+<li><b>Notification Workbench</b> groups related activity for a calmer review.</li>
+<li><b>Thread Studio</b> plans and reorders a numbered series before it goes out.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="syntax">
+<header><span>Thread Studio</span><span>draft</span></header>
+<pre translate="no"><span class="tk-h">1 / 4</span>  Start with the point.
+
+<span class="tk-h">2 / 4</span>  Add the evidence.
+
+<span class="tk-h">3 / 4</span>  Answer the objection.
+
+<span class="tk-h">4 / 4</span>  End with the source.</pre>
+</div>
+<p class="caption">Reorder first. Publish when the sequence is right.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="publish" aria-labelledby="publish-title">
+<div class="wrap">
+<div class="section-head reveal">
+<p class="eyebrow">Publish</p>
+<h2 id="publish-title">Say it once. Send it with care.</h2>
+<p class="lede">The composer knows the active network&rsquo;s rules before you publish: character and link counting, audiences, media, accessibility descriptions, polls and content warnings.</p>
+</div>
+<div class="formats">
+<span class="format">Drafts<small>autosaved by account</small></span>
+<span class="format">Scheduling<small>manage and reschedule</small></span>
+<span class="format">Cross-posting<small>compatible accounts</small></span>
+<span class="format">Media<small>photos and video</small></span>
+<span class="format">Polls<small>server-aware limits</small></span>
+<span class="format">Emoji<small>search the server</small></span>
+</div>
+
+<div class="row">
+<div class="reveal">
+<p class="eyebrow">Drafts and schedules</p>
+<h2>Keep every unfinished thought.</h2>
+<p class="lede">Polylogue autosaves independent posts and replies with their media and settings. Reopen them from a per-account Drafts manager, or schedule a finished post and change the time later.</p>
+<ul class="checks">
+<li><b>Multiple drafts</b>, rather than one fragile composer state.</li>
+<li><b>Network-aware validation</b> before a cross-post goes to accounts with different rules.</li>
+<li><b>Server publishing defaults</b> for audience, language, content warnings and sensitive media.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="card">
+<p class="eyebrow" style="margin-bottom:.6rem">Cross-post with context</p>
+<h3>Differences are explained, not hidden.</h3>
+<p>Polylogue checks each destination before sending. If a network cannot represent the audience, poll, warning or attachments you chose, it tells you why instead of silently changing the post.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="offline" aria-labelledby="offline-title">
+<div class="wrap">
+<div class="row flip">
+<div class="reveal">
+<p class="eyebrow">Offline reading</p>
+<h2 id="offline-title">Keep the things worth returning to.</h2>
+<p class="lede">Download a post, a whole thread or an article into a bounded, file-protected library. Search it on the train, review storage use and remove it whenever you like.</p>
+<ul class="checks">
+<li><b>Clear provenance</b> preserves where every saved item came from.</li>
+<li><b>Media-size controls</b> let you decide how much space downloads may use.</li>
+<li><b>Retention settings</b> keep the library from growing without limit.</li>
+<li><b>Account isolation</b> prevents one sign-in&rsquo;s private material appearing under another.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="backdrop" aria-hidden="true"></div>
+<div class="card">
+<p class="eyebrow" style="margin-bottom:.6rem">All Accounts</p>
+<p style="font:600 clamp(2rem,5vw,3rem)/1.05 var(--serif);margin:0 0 .8rem;color:var(--teal)">Together, never tangled.</p>
+<ul class="checks" style="margin-top:0">
+<li>Read several saved accounts in one combined feed.</li>
+<li>See which network and account every post belongs to.</li>
+<li>Keep credentials, drafts, caches and private data separated underneath.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="assistant" aria-labelledby="assistant-title">
+<div class="wrap">
+<div class="row">
+<div class="reveal">
+<p class="eyebrow">Optional AI</p>
+<h2 id="assistant-title">Bring your own provider, or none at all.</h2>
+<p class="lede">On-device translation is the default. If you want an AI fallback or writing assistant, you choose the provider, use your own key and see what is about to leave the device.</p>
+<ul class="checks">
+<li><b>OpenAI, Anthropic, Google Gemini or a compatible service</b>, configured by you.</li>
+<li><b>AI-first translation is opt-in</b> and limited to public or unlisted content.</li>
+<li><b>The writing assistant is separate from the draft</b> and can insert or replace text only when you ask.</li>
+<li><b>Nothing passes through Pluria Labs.</b> Your provider receives the request directly.</li>
+</ul>
+</div>
+<div class="visual reveal">
+<div class="card">
+<h3>Private means private.</h3>
+<ul class="checks" style="margin-top:.6rem">
+<li>Followers-only and direct content is never sent to an AI provider.</li>
+<li>Provider keys live in device-only Keychain entries.</li>
+<li>Translation works without an AI account wherever Apple supports the languages.</li>
+<li>You can remove the provider and its key at any time.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="privacy" aria-labelledby="privacy-title">
 <div class="wrap">
 <div class="section-head reveal">
 <p class="eyebrow">Privacy</p>
 <h2 id="privacy-title">Your conversations are none of our business.</h2>
-<p class="lede">Polylogue talks to your Mastodon server, not to a server of ours.</p>
+<p class="lede">Polylogue connects your device to the networks you chose. Pluria Labs does not run a social relay, translation proxy or analytics service in the middle.</p>
 </div>
 <div class="privacy-grid">
-<div class="pv reveal"><h3>No Polylogue account</h3><p>Sign in with the Mastodon account you already have. Your password is entered only on your server.</p></div>
-<div class="pv reveal"><h3>No tracking</h3><p>No advertising, no analytics SDK and no telemetry service run by Pluria Labs.</p></div>
-<div class="pv reveal"><h3>Keys in the Keychain</h3><p>Your sign-in token and any AI keys are kept in the Keychain, on that device only.</p></div>
-<div class="pv reveal"><h3>Private stays private</h3><p>Followers-only and direct posts are never sent to an AI service.</p></div>
+<div class="pv reveal"><h3>No Polylogue account</h3><p>Use the Mastodon and Bluesky accounts you already have. Polylogue does not create another identity to follow you around.</p></div>
+<div class="pv reveal"><h3>No tracking</h3><p>No advertising, analytics SDK or telemetry service run by Pluria Labs.</p></div>
+<div class="pv reveal"><h3>Credentials in Keychain</h3><p>Network tokens and optional AI keys are stored in the system Keychain, separated by account and purpose.</p></div>
+<div class="pv reveal"><h3>Translation on device</h3><p>Apple translation and image-text recognition run on your hardware. They do not pass through us.</p></div>
+<div class="pv reveal"><h3>Private stays private</h3><p>Followers-only and direct content is never sent to an external AI provider.</p></div>
+<div class="pv reveal"><h3>Reports are your call</h3><p>Diagnostics leave your device only when you choose to submit a report, and you can review what it contains.</p></div>
 </div>
 <p class="center reveal" style="margin-top:2.2rem"><a class="btn btn-ghost" href="/polylogue/privacy.html">Read the full privacy policy</a></p>
 </div>
 </section>
 
-<section class="alt" id="free" aria-labelledby="free-title">
+<section id="free" aria-labelledby="free-title">
 <div class="narrow center reveal">
 <p class="eyebrow">Free to use</p>
 <h2 id="free-title">Every feature is free.</h2>
-<p class="lede">There are no locked features and no ads. Polylogue will offer the same optional support as Pilcrow: a subscription or one-off voting credits that help decide what gets built next. Votes guide the order of work and never promise a feature.</p>
-<p class="fineprint">Supporting and voting are not in the app yet. They will be added later.</p>
+<p class="lede">There are no locked features and no ads. If Polylogue earns a place in your day, you can support development with an optional subscription or a one-off roadmap credit. Votes guide the order of work and never promise a feature.</p>
 </div>
 <div class="wrap">
 <div class="cards3">
@@ -133,20 +379,20 @@ description: Polylogue is a native Mastodon app for iPhone, iPad and Mac that tr
 <div class="card">
 <h3>Supporter</h3>
 <p class="price">$0.99 <small>a month</small></p>
-<p>Three roadmap votes every month. Votes you have not used expire at the end of the month they came with. Renews automatically until you cancel in your Apple account settings.</p>
+<p>Three roadmap credits each subscription period. Unused subscription credits expire at the end of the period. Renews automatically until you cancel.</p>
 </div>
 <div class="card">
-<h3>One vote</h3>
+<h3>One credit</h3>
 <p class="price">$1.99 <small>each</small></p>
-<p>A single roadmap vote, bought once. It never expires.</p>
+<p>A single roadmap credit, bought once. It never expires.</p>
 </div>
 </div>
 <p class="center fineprint">Planned US prices; the App Store will show the price where you are. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="/polylogue/privacy.html">Privacy Policy</a></p>
-<p class="center fineprint">AI translation is billed by the provider you choose, not by Pluria Labs, and is never needed to use Polylogue.</p>
+<p class="center fineprint">An optional AI provider bills you directly and is never required to use Polylogue.</p>
 </div>
 </section>
 
-<section aria-labelledby="faq-title">
+<section class="alt" id="faq" aria-labelledby="faq-title">
 <div class="wrap">
 <div class="section-head reveal">
 <p class="eyebrow">Questions</p>
@@ -154,18 +400,20 @@ description: Polylogue is a native Mastodon app for iPhone, iPad and Mac that tr
 </div>
 <div class="faq reveal">
 <details><summary>What does Polylogue run on?</summary><p>iPhone and iPad with iOS or iPadOS 18 or later, and Mac with macOS 15 or later.</p></details>
-<details><summary>Do I need a Mastodon account?</summary><p>Yes, on Mastodon or a Mastodon-compatible server. To look around first, choose <strong>Explore with a demo account</strong>; nothing you do there is published.</p></details>
-<details><summary>Do I need an AI service?</summary><p>No. Translation with Apple&rsquo;s framework works without one. AI is a fallback you can turn on.</p></details>
-<details><summary>Is the app itself translated?</summary><p>Not yet. Polylogue&rsquo;s own menus and buttons are in English. It translates the posts you read and the replies you write.</p></details>
-<details><summary>Is Polylogue made by Mastodon?</summary><p>No. Polylogue is an independent app by Pluria Labs and is not affiliated with or endorsed by Mastodon.</p></details>
-<details><summary>Where can I learn how to use it?</summary><p>The <a href="/polylogue/guide/">User Guide</a> covers signing in, translation, writing and your account, with search across the whole guide.</p></details>
+<details><summary>Which networks does it support?</summary><p>Polylogue supports Mastodon-compatible servers and Bluesky. Capabilities vary by network and, for Mastodon, by the server version and configuration.</p></details>
+<details><summary>Do I need an account to try it?</summary><p>No. Choose the demo account to explore the interface offline. You need a Mastodon or Bluesky account only when you want to read your real feeds or publish.</p></details>
+<details><summary>Do I need an AI service?</summary><p>No. Apple&rsquo;s Translation framework works without one wherever it supports the language pair. External AI translation and the writing assistant are optional.</p></details>
+<details><summary>Can I read several accounts together?</summary><p>Yes. All Accounts and mixed feeds combine saved accounts while preserving the source account and keeping their credentials, settings and private data isolated.</p></details>
+<details><summary>Does Polylogue post the original and the translation?</summary><p>It publishes the one version you approve. A social post has one canonical body, so Polylogue keeps your original draft locally rather than publishing an unseen second post.</p></details>
+<details><summary>Is Polylogue made by Mastodon or Bluesky?</summary><p>No. Polylogue is an independent app by Pluria Labs and is not affiliated with or endorsed by Mastodon or Bluesky.</p></details>
+<details><summary>Where can I learn how to use it?</summary><p>The <a href="/polylogue/guide/">User Guide</a> covers signing in, reading, translation, writing and account controls, with search across the guide.</p></details>
 </div>
 </div>
 </section>
 
 <section class="closing" aria-labelledby="closing-title">
 <div class="wrap">
-<h2 id="closing-title">Say it to the whole world.</h2>
+<h2 id="closing-title">Join the whole conversation.</h2>
 <p class="lede" style="margin-inline:auto">Polylogue is coming to iPhone, iPad and Mac. Questions in the meantime? We would be glad to hear from you.</p>
 <div class="cta-row">
 <span class="btn btn-soon" role="note">Coming soon to the App Store</span>

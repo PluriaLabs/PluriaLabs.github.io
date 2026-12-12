@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polylogue Features · Pluria Labs</title>
-<meta name="description" content="Everything Polylogue does: timelines, on-device and optional AI translation, replies across languages, posting, Explore, search, notifications and account controls.">
+<meta name="description" content="Everything Polylogue does across Mastodon and Bluesky: translation, combined feeds, publishing, discovery, offline reading, privacy and the Polylogue Lab.">
 <link rel="canonical" href="https://plurialabs.com/polylogue/features.html">
 <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121819" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pluria Labs">
 <meta property="og:title" content="Polylogue Features · Pluria Labs">
-<meta property="og:description" content="Everything Polylogue does: timelines, on-device and optional AI translation, replies across languages, posting, Explore, search, notifications and account controls.">
+<meta property="og:description" content="Everything Polylogue does across Mastodon and Bluesky: translation, combined feeds, publishing, discovery, offline reading, privacy and the Polylogue Lab.">
 <meta property="og:url" content="https://plurialabs.com/polylogue/features.html">
 <meta property="og:image" content="https://plurialabs.com/polylogue/assets/icon-512.png">
 <meta name="twitter:card" content="summary">
@@ -39,74 +39,92 @@
 <div class="wrap">
 <p class="eyebrow">Polylogue</p>
 <h1>Features</h1>
-<p class="lede">A full Mastodon client, built with SwiftUI for iPhone, iPad and Mac, with translation at its centre.</p>
+<p class="lede">A native social reader for Mastodon and Bluesky on iPhone, iPad and Mac, with translation at its centre.</p>
 </div>
 </div>
 
 <section id="translation" aria-labelledby="translation-title">
 <div class="wrap">
-<div class="section-head reveal">
-<p class="eyebrow">Translation</p>
-<h2 id="translation-title">Understand and be understood.</h2>
-</div>
+<div class="section-head reveal"><p class="eyebrow">Translation</p><h2 id="translation-title">Understand and be understood.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❝</span><h3>Timeline translation</h3><p>Posts in other languages are translated automatically, or only when you ask. Switch between original and translation at any time.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">‡</span><h3>On your device</h3><p>Apple&rsquo;s Translation framework is the default. Translations are cached, and you can clear the cache.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">∞</span><h3>Bridge through English</h3><p>When there is no direct language pair, translate by way of English, with both steps on your device.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❡</span><h3>Text in images</h3><p>Open an image in a conversation to recognize its text, translate it, compare it with the detected text and copy it.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">✦</span><h3>Optional AI translation</h3><p>Use OpenAI, Anthropic, Google Gemini or an OpenAI-compatible service with your own key, as a fallback or first.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">✓</span><h3>Language detection</h3><p>Polylogue checks the post itself, so a wrongly labelled post is less likely to be missed.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">❝</span><h3>Feed translation</h3><p>Translate posts automatically or on request, then switch between the original and translation at any time.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">‡</span><h3>On your device</h3><p>Apple&rsquo;s Translation framework is the default. Bridge through English when a direct language pair is unavailable.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">❡</span><h3>Text in images</h3><p>Recognize image text on device, translate it, compare it with the detected text and copy it.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">#</span><h3>Translated hashtags</h3><p>See useful aliases while retaining the link to the original tag and its real timeline.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✦</span><h3>Optional AI translation</h3><p>Use OpenAI, Anthropic, Gemini or a compatible service with your own key, as a fallback or first.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌘</span><h3>Personal glossary</h3><p>Keep names and specialist terms consistent with an account-scoped translation glossary.</p></article>
 </div>
 </div>
 </section>
 
-<section class="alt" id="writing" aria-labelledby="writing-title">
+<section class="alt" id="networks" aria-labelledby="networks-title">
 <div class="wrap">
-<div class="section-head reveal">
-<p class="eyebrow">Writing</p>
-<h2 id="writing-title">Post with care.</h2>
-</div>
+<div class="section-head reveal"><p class="eyebrow">Networks and accounts</p><h2 id="networks-title">Together without becoming tangled.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❞</span><h3>Reply across languages</h3><p>Write in your language, review and edit the translation, then publish.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">§</span><h3>Shorten with AI</h3><p>When an AI translation runs past 500 characters, ask the same model to tighten it.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❦</span><h3>Photos and video</h3><p>Attach up to four items from Photos or Files, each with an accessibility description.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">≡</span><h3>Polls</h3><p>Two to four choices, single or multiple, from five minutes to seven days, with totals shown or hidden.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">†</span><h3>Audience and warnings</h3><p>Public, Quiet Public or Followers, with content warnings. Replies keep the conversation&rsquo;s privacy.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">¶</span><h3>Drafts and editing</h3><p>Unfinished text is saved for new posts and for each reply. Edit or delete your own posts.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◎</span><h3>Mastodon and Bluesky</h3><p>Use Mastodon-compatible servers and Bluesky through their native APIs, with capabilities adapted to each network.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">∞</span><h3>Multiple accounts</h3><p>Add, switch and remove accounts safely. Credentials, drafts, caches and private data remain isolated.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">≋</span><h3>All Accounts</h3><p>Read saved accounts in a combined feed that keeps the source network and identity visible.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☰</span><h3>Lists and feeds</h3><p>Create Mastodon Custom Feeds, use pinned Bluesky feeds and browse Mastodon 5 Collections where available.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◉</span><h3>Live updates</h3><p>Receive foreground feed and account activity through efficient shared streams with reconnect and polling fallback.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✧</span><h3>Demo account</h3><p>Try the interface offline before signing in. Nothing in the demo can be published.</p></article>
 </div>
 </div>
 </section>
 
 <section id="reading" aria-labelledby="reading-title">
 <div class="wrap">
-<div class="section-head reveal">
-<p class="eyebrow">Reading and discovery</p>
-<h2 id="reading-title">Find the conversation.</h2>
-</div>
+<div class="section-head reveal"><p class="eyebrow">Reading and discovery</p><h2 id="reading-title">Find the conversation and keep your place.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⌂</span><h3>Three timelines</h3><p>Home, Local and Federated, with automatic updates while open, refresh and endless scrolling.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❧</span><h3>Full conversations</h3><p>See a post with what came before it and every reply your server knows about.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">✺</span><h3>Explore</h3><p>Trending posts, hashtags and news from your server, plus account suggestions.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⌕</span><h3>Search</h3><p>Find people, hashtags and posts, including people on other servers.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">☆</span><h3>Favorites, boosts, bookmarks</h3><p>Synced with your server, with their own lists for what you saved and favorited.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">◷</span><h3>Notifications</h3><p>Mentions, follows, favorites, boosts and finished polls, translated like the rest.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌂</span><h3>Flexible feed layouts</h3><p>Choose Full, Media Free or Compact lists. Opening a post always restores the complete conversation.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">❧</span><h3>Full conversations</h3><p>Follow replies, translated quotes, media and polls, or use Conversation Atlas to see the branches.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✺</span><h3>Explore</h3><p>Browse trending posts, hashtags, links and suggested accounts where the active network provides them.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌕</span><h3>Search</h3><p>Find people, hashtags and posts across the network, plus original and translated text encountered locally.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">#</span><h3>Advanced hashtag feeds</h3><p>Save combinations with OR, AND, NOT, source and media rules, then find every followed tag in one directory.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◫</span><h3>Offline library</h3><p>Keep posts, threads and articles with searchable, file-protected snapshots, media limits and retention controls.</p></article>
+</div>
+</div>
+</section>
+
+<section class="alt" id="writing" aria-labelledby="writing-title">
+<div class="wrap">
+<div class="section-head reveal"><p class="eyebrow">Writing</p><h2 id="writing-title">Publish deliberately.</h2></div>
+<div class="grid">
+<article class="feat reveal"><span class="glyph" aria-hidden="true">❞</span><h3>Reply across languages</h3><p>Write in your language, review and edit the destination-language version, then publish only what you approved.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">¶</span><h3>Independent drafts</h3><p>Autosave multiple posts and replies with their media and composer settings, organized by account.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◷</span><h3>Scheduled publishing</h3><p>Schedule posts on supporting servers, then reschedule or cancel them from a native manager.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⇄</span><h3>Cross-posting</h3><p>Publish to compatible saved accounts after Polylogue checks the audience, warning, poll and media rules.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☷</span><h3>Media, polls and emoji</h3><p>Add photos or video with descriptions, create polls and search the active server&rsquo;s custom emoji.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✦</span><h3>Optional writing assistant</h3><p>Use your own provider in a separate, ephemeral conversation with explicit Insert and Replace actions.</p></article>
+</div>
+</div>
+</section>
+
+<section id="lab" aria-labelledby="lab-title">
+<div class="wrap">
+<div class="section-head reveal"><p class="eyebrow">Polylogue Lab</p><h2 id="lab-title">Client-side tools for your attention.</h2></div>
+<div class="grid">
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◇</span><h3>Semantic Lenses</h3><p>Rank recent Home posts around a subject you choose without changing the source feed.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">☀</span><h3>Daily Edition</h3><p>Read a finite, source-linked digest with an ending instead of opening another endless scroll.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌑</span><h3>Post Inbox</h3><p>Keep read-later items, reminders, completed work and things that should resurface.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◌</span><h3>Topic Snoozes</h3><p>Temporarily hide a semantic topic without muting the people discussing it.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌁</span><h3>Conversation Atlas</h3><p>Explore a discussion as a branching map and jump back to every original post.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">≡</span><h3>Thread Studio</h3><p>Plan and reorder a numbered sequence before publishing it.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✎</span><h3>Private people notes</h3><p>Keep device-private, account-scoped context about profiles.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◉</span><h3>Notification Workbench</h3><p>Group related network activity into a calmer review.</p></article>
 </div>
 </div>
 </section>
 
 <section class="alt" id="account" aria-labelledby="account-title">
 <div class="wrap">
-<div class="section-head reveal">
-<p class="eyebrow">People and your account</p>
-<h2 id="account-title">Your space, your rules.</h2>
-</div>
+<div class="section-head reveal"><p class="eyebrow">People, safety and privacy</p><h2 id="account-title">Your space, your rules.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">◉</span><h3>Profiles</h3><p>See an account&rsquo;s details and recent posts, and follow from there.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⊘</span><h3>Mute, block, report</h3><p>Deal with unwanted accounts, and send reports to your moderators, optionally forwarding to theirs.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">✎</span><h3>Edit your profile</h3><p>Name, biography, up to four profile fields, follower approval and discovery.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⚙</span><h3>Server defaults</h3><p>New posts start with the audience, language and warning settings saved on your server.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">▣</span><h3>Native everywhere</h3><p>A sidebar layout on iPad and Mac that folds neatly onto iPhone, in light and dark.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">✧</span><h3>Demo account</h3><p>Try the interface without a server. Nothing is published.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◉</span><h3>Complete profiles</h3><p>Browse posts, replies, media, followers, following, pinned posts, featured tags and Collections where supported.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⊘</span><h3>Mute, block and report</h3><p>Act with relationship-aware controls and manage mutes, blocks, domains and follow requests from People &amp; Safety.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◷</span><h3>Notification control</h3><p>Separate mentions, activity and follows, synchronize unread state and dismiss individual notices.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⚿</span><h3>Keychain credentials</h3><p>Network tokens and optional AI keys are kept in the system Keychain and separated by purpose.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">▣</span><h3>Native everywhere</h3><p>A responsive SwiftUI interface with sidebars on iPad and Mac, a focused iPhone layout, light and dark modes and selectable accents.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✓</span><h3>No tracking</h3><p>No ads, analytics SDK or Pluria Labs telemetry service. External AI is optional and never receives private content.</p></article>
 </div>
 <p class="center reveal" style="margin-top:2.2rem"><a class="btn btn-ghost" href="/polylogue/guide/">Browse the User Guide</a> <a class="btn btn-ghost" href="/polylogue/privacy.html">Read the privacy policy</a></p>
 </div>

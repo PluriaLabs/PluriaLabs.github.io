@@ -108,6 +108,10 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .nav a.keep { display: inline; }
   .brand small { display: none; }
 }
+@media (max-width: 560px) {
+  .nav { gap: .8rem; }
+  .nav a.keep { display: none; }
+}
 @media (max-width: 520px) { .nav a.btn { display: none; } }
 
 /* ---------- hero ---------- */
