@@ -64,7 +64,7 @@ LAYOUT = """<!doctype html>
 <link rel="icon" type="image/svg+xml" href="{assets}/favicon.svg">
 <link rel="icon" type="image/png" href="{assets}/favicon.png">
 <link rel="apple-touch-icon" href="{assets}/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css{stylesheet_version}">
 {jsonld}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -196,6 +196,7 @@ def render(page: dict) -> str:
         assets="/polylogue/assets" if polylogue else "/pilcrow/assets",
         og="/polylogue/assets/icon-512.png" if polylogue else "/pilcrow/assets/og.jpg",
         card="summary" if polylogue else "summary_large_image",
+        stylesheet_version=page.get("stylesheet_version", ""),
         jsonld=page.get("jsonld", ""),
         header=header,
         body=page["body"],
