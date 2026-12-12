@@ -73,7 +73,7 @@ LAYOUT = """<!doctype html>
 {body}
 </main>
 {footer}
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js{script_version}" defer></script>
 {extra}</body>
 </html>
 """
@@ -197,6 +197,7 @@ def render(page: dict) -> str:
         og="/polylogue/assets/icon-512.png" if polylogue else "/pilcrow/assets/og.jpg",
         card="summary" if polylogue else "summary_large_image",
         stylesheet_version=page.get("stylesheet_version", ""),
+        script_version=page.get("script_version", ""),
         jsonld=page.get("jsonld", ""),
         header=header,
         body=page["body"],
