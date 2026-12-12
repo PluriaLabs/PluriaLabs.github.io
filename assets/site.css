@@ -271,7 +271,7 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
 
 /* home */
 .home-hero { padding: clamp(4rem, 10vw, 8rem) 0 clamp(2rem, 5vw, 4rem); text-align: center; background: radial-gradient(60rem 26rem at 50% 0%, color-mix(in srgb, var(--sage) 75%, transparent), transparent 70%); }
-.rotating-phrase { display: inline-grid; vertical-align: baseline; }
+.rotating-phrase { display: inline-grid; vertical-align: baseline; text-align: left; justify-items: start; }
 .rotating-phrase em { grid-area: 1 / 1; color: var(--teal); font-style: italic; }
 .phrase-primary { opacity: 1; animation: phrase-primary 7s ease-in-out infinite; }
 .phrase-alternate { opacity: 0; animation: phrase-alternate 7s ease-in-out infinite; }
