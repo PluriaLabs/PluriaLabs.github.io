@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://plurialabs.com/</loc></url>
+<url><loc>https://plurialabs.com/pickybits/</loc></url>
+<url><loc>https://plurialabs.com/pickybits/features.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/01-meet-pickybits.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/02-open-create-and-save-files.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/03-find-your-way-around.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/04-read-the-hex-view.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/05-edit-bytes.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/06-inspect-values.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/07-text-encodings.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/08-search-and-go-to-a-position.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/09-use-the-histogram.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/10-read-a-files-structure.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/11-make-your-own-grammar.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/12-work-with-network-captures.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/13-receive-a-live-stream-on-mac.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/14-copy-export-and-print.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/15-themes.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/16-privacy-and-stored-data.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/17-keyboard-shortcuts.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/guide/18-troubleshoot-common-problems.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/privacy.html</loc></url>
+<url><loc>https://plurialabs.com/pickybits/support.html</loc></url>
 <url><loc>https://plurialabs.com/pilcrow/</loc></url>
 <url><loc>https://plurialabs.com/pilcrow/compare.html</loc></url>
 <url><loc>https://plurialabs.com/pilcrow/guide/</loc></url>

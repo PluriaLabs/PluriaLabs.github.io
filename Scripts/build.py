@@ -6,7 +6,7 @@ Usage:  python3 -I Scripts/build.py [--policies DIR] [--guide FILE]
 Reads  src/pages/**/*.html   (a small header, a line of three dashes, then the body),
 the privacy policies (Markdown, one per language) from the Policies repo, and the
 Pilcrow User Guide (Markdown files in src/guide/, joined in file-name order), plus Polylogue's guide
-(src/guide-polylogue/) and privacy policy (also from the Policies repo), and writes plain HTML
+(src/guide-polylogue/) and privacy policy, and the same two for PickyBits (policies also from the Policies repo), and writes plain HTML
 next to them in the repo root, plus sitemap.xml, robots.txt and the guide's search index.
 GitHub Pages serves the result as it is; there is no other build step.
 """
@@ -26,6 +26,7 @@ POLICIES = HOME / "Policies and Licenses" / "Pilcrow"
 GUIDE = ROOT / "src" / "guide"
 ROADMAPS = HOME / "Support" / "Pilcrow" / "Roadmaps"  # the same round files the app reads
 POLYLOGUE_GUIDE = ROOT / "src" / "guide-polylogue"
+PICKYBITS_GUIDE = ROOT / "src" / "guide-pickybits"
 SITE = "https://plurialabs.com"
 EMAIL = "support@plurialabs.com"
 
@@ -109,12 +110,26 @@ HEADER_POLYLOGUE = """<header class="site-header">
 </div>
 </header>"""
 
+HEADER_PICKYBITS = """<header class="site-header">
+<div class="wrap">
+<a class="brand" translate="no" href="/pickybits/" aria-label="PickyBits home"><img class="mark" src="/pickybits/assets/favicon.svg" alt="" width="32" height="32">PickyBits</a>
+<nav class="nav" aria-label="Main">
+<a class="keep" href="/pickybits/features.html"{cur_features}>Features</a>
+<a class="keep" href="/pickybits/guide/"{cur_guide}>User Guide</a>
+<a href="/pickybits/support.html"{cur_support}>Support</a>
+<a href="/pickybits/privacy.html"{cur_privacy}>Privacy</a>
+<a class="btn btn-primary btn-sm" href="/pickybits/#get">Get PickyBits</a>
+</nav>
+</div>
+</header>"""
+
 HEADER_LABS = """<header class="site-header">
 <div class="wrap">
 <a class="brand" translate="no" href="/" aria-label="Pluria Labs home">Pluria Labs</a>
 <nav class="nav" aria-label="Main">
 <a class="keep" href="/pilcrow/">Pilcrow</a>
 <a class="keep" href="/polylogue/">Polylogue</a>
+<a class="keep" href="/pickybits/">PickyBits</a>
 <a href="/pilcrow/support.html">Support</a>
 <a href="https://github.com/PluriaLabs">GitHub</a>
 </nav>
@@ -156,6 +171,17 @@ FOOTER = """<footer class="site-footer">
 </ul>
 </div>
 <div>
+<h4>PickyBits</h4>
+<ul>
+<li><a href="/pickybits/">Overview</a></li>
+<li><a href="/pickybits/features.html">Features</a></li>
+<li><a href="/pickybits/guide/">User Guide</a></li>
+<li><a href="/pickybits/support.html">Support</a></li>
+<li><a href="/pickybits/privacy.html">Privacy policy</a></li>
+<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></li>
+</ul>
+</div>
+<div>
 <h4>Pluria Labs</h4>
 <ul>
 <li><a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a></li>
@@ -173,8 +199,12 @@ def render(page: dict) -> str:
     path = page["path"]
     lang = page.get("lang", "en")
     polylogue = path.startswith("/polylogue/")
+    pickybits = path.startswith("/pickybits/")
     cur = lambda yes: ' aria-current="page"' if yes else ""
-    header = HEADER_LABS if page.get("section") == "labs" else HEADER_POLYLOGUE.format(
+    header = HEADER_LABS if page.get("section") == "labs" else HEADER_PICKYBITS.format(
+        cur_features=cur(path == "/pickybits/features.html"), cur_guide=cur(path.startswith("/pickybits/guide/")),
+        cur_support=cur(path == "/pickybits/support.html"), cur_privacy=cur(path == "/pickybits/privacy.html"),
+    ) if pickybits else HEADER_POLYLOGUE.format(
         cur_features=cur(path == "/polylogue/features.html"), cur_guide=cur(path.startswith("/polylogue/guide/")),
         cur_support=cur(path == "/polylogue/support.html"), cur_privacy=cur(path == "/polylogue/privacy.html"),
     ) if polylogue else HEADER_PILCROW.format(
@@ -193,9 +223,9 @@ def render(page: dict) -> str:
         canonical=SITE + path,
         alternates=page.get("alternates", ""),
         site=SITE,
-        assets="/polylogue/assets" if polylogue else "/pilcrow/assets",
-        og="/polylogue/assets/icon-512.png" if polylogue else "/pilcrow/assets/og.jpg",
-        card="summary" if polylogue else "summary_large_image",
+        assets="/pickybits/assets" if pickybits else "/polylogue/assets" if polylogue else "/pilcrow/assets",
+        og="/pickybits/assets/icon-512.png" if pickybits else "/polylogue/assets/icon-512.png" if polylogue else "/pilcrow/assets/og.jpg",
+        card="summary" if polylogue or pickybits else "summary_large_image",
         stylesheet_version=page.get("stylesheet_version", ""),
         script_version=page.get("script_version", ""),
         jsonld=page.get("jsonld", ""),
@@ -537,13 +567,13 @@ def build_privacy() -> list:
     return urls
 
 
-def build_polylogue_privacy() -> list:
-    """Polylogue's policy is in English only. It sits beside Pilcrow's folder in the Policies repo."""
-    source = POLICIES.parent / "Polylogue" / "privacy-policy.md"
+def build_english_privacy(app: str, name: str) -> list:
+    """Polylogue's and PickyBits' policies are in English only. Each sits beside Pilcrow's folder in the Policies repo."""
+    source = POLICIES.parent / name / "privacy-policy.md"
     title, desc, body = markdown(source.read_text(encoding="utf-8"), "en")
-    url = "/polylogue/privacy.html"
+    url = f"/{app}/privacy.html"
     page_body = (
-        f'<div class="page-head"><div class="narrow"><p class="eyebrow">Polylogue</p><h1>{html.escape(title)}</h1></div></div>\n'
+        f'<div class="page-head"><div class="narrow"><p class="eyebrow">{name}</p><h1>{html.escape(title)}</h1></div></div>\n'
         f'<div class="narrow prose">\n{body}\n</div>'
     )
     write(url, render({"path": url, "title": title, "description": desc, "body": page_body}))
@@ -750,6 +780,13 @@ GUIDES = {
         "routes": [("New to Polylogue", ["I", "II"]), ("Translation", ["III"]), ("Posting", ["IV"]),
                    ("Account and help", ["V", "VI"])],
     },
+    "pickybits": {
+        "name": "PickyBits", "index": "/assets/pickybits-guide-index.json",
+        "lede": "Inspect and edit binary files on Mac and iPad.",
+        "description": "The task-based guide to PickyBits: viewing and editing bytes, search, grammars, network captures and export.",
+        "routes": [("New to PickyBits", ["I", "II"]), ("Searching and analysis", ["III"]), ("File formats", ["IV"]),
+                   ("Network captures", ["V"]), ("Settings and help", ["VI"])],
+    },
 }
 
 
@@ -904,7 +941,8 @@ def main() -> None:
     args = ap.parse_args()
     POLICIES, GUIDE, ROADMAPS = args.policies, args.guide, args.roadmaps
     urls = build_pages() + build_themes() + build_roadmap() + build_privacy() + build_guide(GUIDE)
-    urls += build_polylogue_privacy() + build_guide(POLYLOGUE_GUIDE, "polylogue")
+    urls += build_english_privacy("polylogue", "Polylogue") + build_guide(POLYLOGUE_GUIDE, "polylogue")
+    urls += build_english_privacy("pickybits", "PickyBits") + build_guide(PICKYBITS_GUIDE, "pickybits")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{SITE}{u}</loc></url>" for u in sorted(set(urls))]
     sm.append("</urlset>")

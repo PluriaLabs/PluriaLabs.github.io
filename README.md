@@ -12,7 +12,7 @@ JavaScript (`assets/site.js`).
 | `src/jsonld/` | Structured data for search engines |
 | `src/themes/` | Example themes (copied from the app repo's `Examples/Themes`), zipped into `pilcrow/assets/themes/` for the Themes page |
 | `Scripts/build.py` | Builds everything below from `src/` and the privacy policies |
-| `index.html`, `pilcrow/`, `polylogue/`, `404.html` | Build output. Commit it; Pages serves it as it is |
+| `index.html`, `pilcrow/`, `polylogue/`, `pickybits/`, `404.html` | Build output. Commit it; Pages serves it as it is |
 | `pilcrow/privacy.html`, `pilcrow/privacy/<lang>.html` | The privacy policy in 23 languages, built from the Policies repo |
 | `pilcrow/guide/` | The User Guide: a home page plus one page per chapter, built from `Documentation/User Guide.md` in the app repo (read only) |
 | `assets/guide-index.json`, `assets/guide.js` | The guide's search index (built) and its search script |
@@ -32,6 +32,19 @@ JavaScript (`assets/site.js`).
 
 Before Polylogue's launch: add the App Store link, set the policy's effective date, and update the
 "not in the app yet" wording about support and voting once it ships.
+
+## PickyBits
+
+| Path | What it is |
+| --- | --- |
+| `src/pages/pickybits/` | Overview, Features and Support |
+| `src/guide-pickybits/` | The PickyBits User Guide (Markdown, same headings as Pilcrow's) |
+| `PickyBits/privacy-policy.md` in `PluriaLabs/Policies-and-Licenses` | The privacy policy, English only |
+| `pickybits/assets/` | Icons, and iPad Simulator screenshots of the app with a PNG open |
+| `pickybits/` (HTML), `assets/pickybits-guide-index.json` | Build output |
+
+Before PickyBits' launch: add the App Store link, set the policy's effective date, and check the guide against the
+released app.
 
 ## Edit and rebuild
 

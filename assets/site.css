@@ -238,8 +238,9 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
 
 /* ---------- footer ---------- */
 .site-footer { border-top: 1px solid var(--rule); background: var(--paper-2); padding: 3rem 0 2.5rem; font-size: .95rem; color: var(--ink-soft); }
-.foot-grid { display: grid; gap: 2rem; grid-template-columns: 1.4fr repeat(3, 1fr); }
+.foot-grid { display: grid; gap: 2rem; grid-template-columns: 1.4fr repeat(4, 1fr); }
 @media (max-width: 700px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-grid > :first-child { grid-column: 1 / -1; } }
+@media (min-width: 701px) and (max-width: 900px) { .foot-grid { grid-template-columns: repeat(3, 1fr); } .foot-grid > :first-child { grid-column: 1 / -1; } }
 .site-footer h4 { margin: 0 0 .7rem; font: 600 .78rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faint); }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
 .site-footer a { color: var(--ink-soft); text-decoration: none; }
