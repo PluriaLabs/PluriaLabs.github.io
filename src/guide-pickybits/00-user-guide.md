@@ -264,11 +264,12 @@ Built-in themes are read-only. Duplicate one to change its colors, or make a new
 
 # Chapter 16: Privacy and stored data
 
-PickyBits does not send your files or anything about them to Pluria Labs. It keeps these on your device:
+PickyBits does not send your files or anything about them to Pluria Labs by itself. A bug report holds only what you choose to put in it, and it is public. PickyBits keeps these on your device:
 
 - records of unsaved edits, so they can be recovered;
 - your grammars, their test files, and your themes;
-- settings such as the chosen theme.
+- settings such as the chosen theme;
+- a diagnostic log, crash reports and the bug reports you follow.
 
 Saving a document or discarding its changes removes its recovery record. Read the [privacy policy](/pickybits/privacy.html) for details.
 
