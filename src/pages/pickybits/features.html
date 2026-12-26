@@ -1,5 +1,5 @@
 title: PickyBits Features · Pluria Labs
-description: Everything PickyBits does on Mac and iPad: hex editing, grammars, search, histograms, network captures, export and themes.
+description: Everything PickyBits does on Mac and iPad: hex editing, grammars, find and replace, file comparison, hashes, YARA rules, network captures and more.
 ---
 <div class="page-head">
 <div class="wrap">
@@ -13,6 +13,9 @@ description: Everything PickyBits does on Mac and iPad: hex editing, grammars, s
 <div class="section-head reveal"><p class="eyebrow">Editing</p><h2 id="editing-title">Change bytes with care.</h2></div>
 <div class="grid">
 <article class="feat reveal"><span class="glyph" aria-hidden="true">✎</span><h3>Overwrite and insert</h3><p>Type hex digits or text. Delete, cut down or grow a file, with undo and redo.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">▦</span><h3>Fill a selection</h3><p>Repeat a pattern of bytes or text over it, or fill it with random bytes.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">±</span><h3>See your changes</h3><p>Unsaved changes are marked in the bytes and the structure. Step through them, see what was there, and revert.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✚</span><h3>IPS patches</h3><p>Apply a patch in one step that you can undo.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">∞</span><h3>Very large files</h3><p>Files are read as needed instead of being loaded into memory.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">↺</span><h3>Crash recovery</h3><p>Unsaved edits are recorded as you work and offered back after a crash.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">⚑</span><h3>Changes on disk</h3><p>PickyBits warns you if another app changes, moves or deletes the file you have open.</p></article>
@@ -27,9 +30,12 @@ description: Everything PickyBits does on Mac and iPad: hex editing, grammars, s
 <div class="section-head reveal"><p class="eyebrow">Viewing</p><h2 id="viewing-title">Read bytes the way they were written.</h2></div>
 <div class="grid">
 <article class="feat reveal"><span class="glyph" aria-hidden="true">#</span><h3>Units and byte order</h3><p>Show bytes, words, double words or quad words, little or big endian.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">◎</span><h3>Value inspector</h3><p>See the bytes at the cursor as integers and floats, and type a new value to write it back.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◎</span><h3>Value inspector</h3><p>Integers, floats, variable-length numbers, text, dates, GUIDs and colors at the cursor. Type a new number to write it back.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">❝</span><h3>Text encodings</h3><p>ASCII, Latin, Windows and Mac code pages, UTF-8, UTF-16, Shift JIS and EUC-JP.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⊟</span><h3>Character tables</h3><p>Add your own .tbl files for game text and other private encodings.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">‡</span><h3>Compare code pages</h3><p>See the same bytes under every encoding at once to find the right one.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⚐</span><h3>Bookmarks</h3><p>Name and color the places you want to return to, with comments.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◨</span><h3>Previews</h3><p>Show bytes as an image, a sound, raw pixels or a place on a map.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">→</span><h3>Go to position</h3><p>Jump to a hex or decimal offset, forward from the cursor or back from the end.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">☰</span><h3>Row width</h3><p>Fit the window, or fix 8, 16, 24 or 32 bytes a row.</p></article>
 </div>
@@ -40,9 +46,10 @@ description: Everything PickyBits does on Mac and iPad: hex editing, grammars, s
 <div class="wrap">
 <div class="section-head reveal"><p class="eyebrow">Structure</p><h2 id="structure-title">From bytes to meaning.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">❖</span><h3>Automatic detection</h3><p>Known formats are recognised by their signature or file extension.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">❖</span><h3>Automatic detection</h3><p>Known formats are recognized by their signature or file extension.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">☷</span><h3>Structure tree</h3><p>Position, offset, length, index and value for every field, colored in the hex view.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⚠</span><h3>Problems flagged</h3><p>Values that do not match the format are marked where they occur.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">✐</span><h3>Edit fields</h3><p>Type a new value for a field and see the bytes it will write.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⚠</span><h3>Problems listed</h3><p>Values that do not match the format are marked, and listed with where they are.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">✦</span><h3>Grammar editor</h3><p>Build structures and elements, set types and conditions, and watch the preview update.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">❡</span><h3>Templates</h3><p>Start from records, chunks, tables, tagged unions, bit fields and other common shapes.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">⇪</span><h3>Share grammars</h3><p>Export and import .pbgrammar files.</p></article>
@@ -52,12 +59,18 @@ description: Everything PickyBits does on Mac and iPad: hex editing, grammars, s
 
 <section class="alt" id="search" aria-labelledby="search-title">
 <div class="wrap">
-<div class="section-head reveal"><p class="eyebrow">Search and analysis</p><h2 id="search-title">Find it, count it.</h2></div>
+<div class="section-head reveal"><p class="eyebrow">Search and analysis</p><h2 id="search-title">Find it, count it, check it.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⌕</span><h3>Text and numbers</h3><p>Search in any supported encoding, or for integers and floats of a chosen size and byte order.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⌕</span><h3>Text and numbers</h3><p>Search in any supported encoding, or for a number or a range of numbers.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">∗</span><h3>Regular expressions</h3><p>Match patterns of bytes, and reuse what was matched in the replacement.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">?</span><h3>Byte masks</h3><p>Use wildcards for whole bytes or half bytes.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⇆</span><h3>Find and replace</h3><p>Replace one match at a time or all of them, undone in one step.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">“</span><h3>Strings</h3><p>List the readable runs in a file or selection.</p></article>
-<article class="feat reveal"><span class="glyph" aria-hidden="true">▥</span><h3>Histogram</h3><p>A chart and sortable table of byte frequencies, with entropy.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">▥</span><h3>Histogram</h3><p>A chart and sortable table of byte frequencies, with values you can mute.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">∿</span><h3>Entropy along the file</h3><p>Spot compressed or encrypted stretches and see the kinds of byte in each.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">∑</span><h3>Hashes and checksums</h3><p>CRCs, Adler-32, MD5 and the SHA family, plus a CRC of your own.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">◈</span><h3>YARA rules</h3><p>Scan a file with your rule files and jump to what matched.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⇔</span><h3>Compare files</h3><p>Two files side by side, with insertions and removals lined up.</p></article>
 </div>
 </div>
 </section>
@@ -79,7 +92,8 @@ description: Everything PickyBits does on Mac and iPad: hex editing, grammars, s
 <div class="wrap">
 <div class="section-head reveal"><p class="eyebrow">Output and appearance</p><h2 id="output-title">Take it with you.</h2></div>
 <div class="grid">
-<article class="feat reveal"><span class="glyph" aria-hidden="true">⧉</span><h3>Copy as</h3><p>Hex, C array, Base64, text or a hex dump.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⧉</span><h3>Copy as</h3><p>Hex, text, C, Swift, Python and Rust arrays, Base64, Intel HEX, S-records or a hex dump.</p></article>
+<article class="feat reveal"><span class="glyph" aria-hidden="true">⇧</span><h3>Import</h3><p>Open the bytes in an Intel HEX, S-record or Base64 file.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">⇩</span><h3>Export</h3><p>Save a selection as its own file, or export a hex dump.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">⎙</span><h3>Print</h3><p>Print a selection or a small file as a hex dump.</p></article>
 <article class="feat reveal"><span class="glyph" aria-hidden="true">◐</span><h3>Themes</h3><p>Built-in color themes, a theme editor, and import and export.</p></article>
